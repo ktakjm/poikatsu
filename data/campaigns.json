@@ -1,6 +1,6 @@
 {
   "schema_version": 14,
-  "updated_at": "2026-10-24",
+  "updated_at": "2026-12-17",
   "campaigns": [
     {
       "id": "smcc_combini_restaurant",
@@ -132,7 +132,7 @@
         { "merchant_id": "akachan_honpo", "eligible_notes": ["Online Shop含む"], "ineligible_notes": ["Amexは店頭決済のみ対象外(Online Shopは対象)"], "ineligible_brands": ["Amex"], "official_store_list": {"eligible_stores": ["シーナシーナ屯田", "新さっぽろアークシティ", "アリオ札幌", "シーナシーナ青森", "仙台泉", "ヨークパーク郡山", "トナリエつくば", "ニューポートひたちなか", "ベルモール", "高崎", "スマーク伊勢崎", "ステラタウン大宮", "アリオ川口", "エミテラス所沢", "アリオ深谷", "アリオ上尾", "ALCo越谷", "和光イトーヨーカドー", "アリオ鷲宮", "テラスモール松戸", "アリオ柏", "アリオ市原", "四街道イトーヨーカドー", "アリオ北砂", "ウィラ大井", "池袋東武", "セブンタウン小豆沢", "アリオ西新井", "アリオ亀有", "アリオ葛西", "セレオ八王子", "昭島イトーヨーカドー", "武蔵小金井イトーヨーカドー", "東久留米イトーヨーカドー", "横浜別所イトーヨーカドー", "港南台バーズ", "グランツリー武蔵小杉", "溝口", "古淵イトーヨーカドー", "アリオ橋本", "テラスモール湘南", "大和鶴間イトーヨーカドー", "新潟亀田アピタ", "リバーサイド千秋", "ファボーレ", "アピタタウン金沢ベイ", "アルプラザ小松", "福井", "甲府昭和イトーヨーカドー", "アリオ上田", "アイシティ２１", "カラフルタウン岐阜", "静岡イトーヨーカドー", "浜松プラザ", "アクロスプラザ春日井", "リーフウォーク稲沢", "プライムツリー赤池", "ビバシティ彦根", "エイスクエア草津", "洛北阪急スクエア", "MOMOテラス", "精華台", "あべのイトーヨーカドー", "京阪シティモール", "大阪本町", "高槻阪急スクエア", "くずはモール", "アリオ八尾", "ホームズ寝屋川", "スマイル御影クラッセ", "ブルメール舞多聞", "カナート西神戸", "ゆめタウン姫路", "MEGAドン・キホーテ姫路広畑", "つかしん", "明石イトーヨーカドー", "トナリエ大和高田", "イズミヤ和歌山", "ゆめタウン出雲", "ハピータウン岡南", "ブランチ北長瀬", "フジグラン緑井", "ゆめタウンみゆき", "ゆめタウン福山", "ゆめタウン廿日市", "イオンタウン防府", "ゆめタウン徳島", "瓦町FLAG", "エミフルMASAKI", "リバーウォーク北九州", "福岡マリナタウン", "ガーデンズ千早", "ゆめタウン飯塚", "ゆめタウン筑紫野", "ゆめタウン佐賀", "ゆめタウンはません", "ゆめタウン光の森", "パークプレイス大分", "ニトリモール宮崎", "オプシアミスミ", "浦添西海岸パルコシティ", "ハンビータウン", "西原シティ"], "ineligible_stores": ["ララガーデン長町", "ララガーデン川口", "ララガーデン春日部", "ららぽーと富士見", "ららぽーと新三郷", "幕張イトーヨーカドー", "ららぽーとTOKYO-BAY", "ららぽーと柏の葉", "アルカキット錦糸町", "ららぽーと豊洲", "ららぽーと立川立飛", "ららぽーと横浜", "立場イトーヨーカドー", "ラゾーナ川崎", "ららぽーと湘南平塚", "ららぽーと海老名", "ららぽーと沼津", "ららぽーと磐田", "ららぽーと名古屋みなとアクルス", "ららぽーと安城", "ららぽーと愛知東郷", "ららぽーと堺", "ららぽーとEXPOCITY", "ららぽーと和泉", "ららぽーと門真", "ららぽーと甲子園"], "updated_date": "2026-06-15", "date_is_official": false, "source_url": "https://www.akachan.jp/topics/mufgCPlist/"} },
         { "merchant_id": "curves", "eligible_notes": ["入会金・月会費が対象"], "ineligible_brands": [] }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "jcb_jpoint_partner",
@@ -187,7 +187,7 @@
         { "merchant_id": "haruyama", "rate_override": 2.5, "ineligible_notes": ["オンラインストアでのカード決済は対象外(店頭での支払いのみ対象)"], "official_store_list": {"ineligible_stores": ["西友厚別", "イオン三笠"], "updated_date": "2026-08-07", "date_is_official": false, "source_url": "https://j-pointpartner.jcb.co.jp/shop/000336"} },
         { "merchant_id": "owndays", "rate_override": 1.5, "ineligible_notes": ["オンラインストアでのカード決済は対象外(店頭での支払いのみ対象)"], "store_list_url": "https://j-pointpartner.jcb.co.jp/shop/000028", "official_store_list": {"eligible_stores": ["池袋西口店", "秋津店", "サンエー西原シティ店", "ブルメール舞多聞店", "本厚木店", "豊見城店", "秋葉原ラジオ会館店", "サンエーマチナトシティ店", "サンエー大山シティー店", "サンエー具志川メインシティ店", "心斎橋店", "吉祥寺店", "サンエー八重瀬店", "ザ・ビッグ豊平店", "サンエー石川シティ店", "サンエー那覇メインプレイス店", "京王高幡不動SC店", "くみまちモールあさか店", "赤羽ビビオ店", "渋谷地下街店", "石垣島店", "カインズ前橋吉岡店", "島忠ホームズ所沢店", "久米島店", "ヨリマチFUSHIMI店", "サンエー大湾シティ店", "ビナフロント海老名店", "JR佐賀店", "宮古島店", "HAB@熊本店"], "list_is_exhaustive": true, "updated_date": "2026-08-07", "date_is_official": false, "source_url": "https://j-pointpartner.jcb.co.jp/shop/000028"} }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "dcard_tokuyakuten",
@@ -217,7 +217,8 @@
         "スターバックスは2025-05-01利用分から特約店ポイント3倍→2倍(計4%→3%)に改定(公式お知らせ 2025-04-02)。Starbucks eGift(二次情報で7%)は購入がネット限定のため収録しない(2026-08-15判断)",
         "ドトール・エクセルシオールの計4%(特約店3%+決済1%)は公式店舗ページが移設中(2026-08-14時点404)のため検索結果上の公式記載+二次情報で起こし、2026-08-15にユーザーが4%を目視確認済み",
         "特約店は事前エントリー不要(J-POINTパートナーと異なり登録手続きが無い)",
-        "特約店一覧ページ(dcard.docomo.ne.jp/st/dpoint_tokuyaku/)の店舗リストはJSONP描画のため直接読めない(ガードレール4)。発見は二次情報クロスチェック+店舗別公式ページで行う(sources.md「NTTドコモ(dカード特約店)」)"
+        "特約店一覧ページ(dcard.docomo.ne.jp/st/dpoint_tokuyaku/)の店舗リストはJSONP描画のため直接読めない(ガードレール4)。発見は二次情報クロスチェック+店舗別公式ページで行う(sources.md「NTTドコモ(dカード特約店)」)",
+        "公式ページに2026年12月以降のポイント還元率・年会費の見直し予定の告知あり(2026-12-17確認)。新制度の詳細は未確定のため現行値のまま据え置き、公表後に要確認"
       ],
       "merchant_rules": [
         { "merchant_id": "matsukiyo", "rate_override": 3.0, "eligible_notes": ["マツキヨココカラオンラインストアでの利用も対象"], "ineligible_notes": ["一部対象外の店舗・商品あり(対象店舗はマツキヨココカラオンラインストアの個店ページで確認)"] },
@@ -227,7 +228,7 @@
         { "merchant_id": "excelsior", "rate_override": 4.0, "eligible_notes": ["ドトール バリューカードはエクセルシオール カフェでも利用できる"], "ineligible_notes": ["対象はドトール バリューカードへのクレジットチャージのみ(チャージ時にポイント付与。マイドトール登録によるオンラインチャージ)", "店頭ではクレジットカードでのチャージ不可(店頭での支払い自体はポイント付与の対象外)"] },
         { "merchant_id": "tower_records", "rate_override": 2.0, "ineligible_notes": ["iDでの支払いのみ対象(Visa/Mastercardでのカード決済は対象外)", "一部対象外の店舗あり", "dカード プリペイドは対象外"] }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "epos_yutai_monteroza",
@@ -282,7 +283,7 @@
         { "merchant_id": "bariyasu_sakaba", "rate_override": 2.5 },
         { "merchant_id": "kamifusen", "rate_override": 2.5 }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "epos_yutai_keyuca",
@@ -314,7 +315,7 @@
       "merchant_rules": [
         { "merchant_id": "keyuca", "rate_override": 2.5 }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "epos_yutai_karaokekan",
@@ -345,7 +346,7 @@
       "merchant_rules": [
         { "merchant_id": "karaoke_kan", "rate_override": 30.0 }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "epos_yutai_bigecho_course",
@@ -371,7 +372,7 @@
       "merchant_rules": [
         { "merchant_id": "big_echo", "rate_override": 10.0 }
       ],
-      "verified_date": "2026-09-09"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "epos_yutai_presentation",
@@ -395,227 +396,7 @@
         { "merchant_id": "big_echo", "rate_override": 30.0, "ineligible_notes": ["一般料金からの割引(ビッグエコー会員割引・他の割引や特典・キャンペーンとの併用不可)", "ドリンクバー付き・飲み放題コースの利用時は対象外(コース利用はエポスカード決済で総額10%OFFの優待が対象)", "パーティーコース・テレワークプランは対象外", "一部店舗は対象外"] },
         { "merchant_id": "jankara", "rate_override": 20.0, "ineligible_notes": ["エポトクプラザのクーポン画面(QRコード)の提示なしは対象外(精算機で読み取り)", "19時より前の入店は対象外", "1名での利用は対象外(2名以上1組が条件)", "他のクーポンとの併用不可"] }
       ],
-      "verified_date": "2026-09-09"
-    },
-    {
-      "id": "yuzawa_2026_07",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "湯沢市キャッシュレスで買い物キャンペーン",
-      "rate_base": 10.0,
-      "period_start": "2026-07-01",
-      "period_end": "2026-09-30",
-      "per_transaction_cap": 3000,
-      "period_total_cap": 5000,
-      "cap_note": "決済サービスごとに適用",
-      "may_end_early": true,
-      "region": {
-        "name": "湯沢市",
-        "prefecture": "秋田県"
-      },
-      "ineligible_notes": [
-        "インターネット販売・モバイルオーダー・公共料金/納税・タバコ・商品券/プリペイドカード・医療費自己負担分等は対象外"
-      ],
-      "payment_variants": [
-        {
-          "payment_method_id": "paypay",
-          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
-          "detail_url": "https://paypay.ne.jp/event/akita-yuzawa-city/",
-          "ineligible_notes": ["自動販売機/券売機・PayPay商品券での支払いは対象外"],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "aupay",
-          "point_currency_id": "aupay_balance",
-          "detail_url": "https://media.aupay.wallet.auone.jp/dominant/lp/202607_yuzawa/",
-          "memo": ["還元はau PAY残高(税抜相当額基準)"],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "dpay",
-          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/yuzawa/",
-          "ineligible_notes": ["自動販売機/券売機での支払いは対象外"],
-          "memo": ["還元はdポイント(期間・用途限定)"],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "rakuten_pay",
-          "detail_url": "https://yuzawa-cashless.jp/",
-          "verified_date": "2026-07-18"
-        }
-      ]
-    },
-    {
-      "id": "aupay_ksdenki_coupon_2026_09",
-      "type": "promotion",
-      "benefit_type": "discount",
-      "store_scope": "managed",
-      "payment_method_id": "aupay",
-      "name": "ケーズデンキの対象店舗で使える au PAY 1,000円割引クーポン(9月分)",
-      "payment_instruction": "au PAYアプリで事前にクーポンを獲得し、コード支払いで支払う",
-      "discount_amount": 1000,
-      "period_start": "2026-09-19",
-      "period_end": "2026-09-23",
-      "min_purchase": 20000,
-      "usage_limit": 1,
-      "ineligible_notes": [
-        "事前にクーポンの獲得が必要(支払い後のクーポン利用は不可)",
-        "POSAカード・金券類は対象外"
-      ],
-      "memo": [
-        "同一クーポンの8月分は aupay_ksdenki_coupon_2026_08(8/11〜8/16)",
-        "利用は1au IDあたり1回まで"
-      ],
-      "merchant_rules": [
-        { "merchant_id": "ksdenki" }
-      ],
-      "detail_url": "https://media.aupay.wallet.auone.jp/articles/5150",
-      "verified_date": "2026-08-21"
-    },
-    {
-      "id": "rakuten_pay_lastsunday_2026_09",
-      "type": "promotion",
-      "benefit_type": "rebate",
-      "store_scope": "managed",
-      "payment_method_id": "rakuten_pay",
-      "name": "対象店舗限定！毎月最終日曜日は楽天ペイのお支払いで最大10%還元(2026/8/30〜2026/12/27)",
-      "display_name": "楽天ペイ×スーパー/ドラッグ",
-      "payment_instruction": "楽天ペイのコード・QR払いまたはセルフ払いで支払う",
-      "rate_base": 10.0,
-      "period_start": "2026-09-27",
-      "period_end": "2026-09-27",
-      "period_total_cap": 2000,
-      "may_end_early": true,
-      "eligible_notes": [
-        "対象は全国のスーパー・ドラッグストア26社(アプリ未収録のチェーンはお店検索・地図に出ない)"
-      ],
-      "ineligible_notes": [
-        "一部対象外の店舗・商品あり",
-        "楽天ペイアプリ内の請求書払い・楽天ポイントカード払いは対象外",
-        "楽天ポイントカード提示によるポイント利用分は対象外"
-      ],
-      "memo": [
-        "「最大10%」はキャンペーン特典分8.5%+楽天ペイ通常還元最大1.5%の合算(通常還元分は支払い元設定で変動。かねひでのみ特典分9.0%+通常還元最大1.0%で合計10%は同じ)",
-        "特典分は期間限定ポイント(進呈から2カ月有効)で支払い日の翌々月末頃に付与。通常還元分は通常ポイント",
-        "対象日1日あたり上限2,000ポイントは period_total_cap に反映済み(単日エントリのため期間上限=1日上限)",
-        "楽天ペイメント「生活応援キャンペーン企画第1弾」。対象日は毎月最終日曜(8/30・9/27・10/25・11/29・12/27)で recurrence では表現できないため、対象日ごとの単日エントリ5件(rakuten_pay_lastsunday_2026_08〜2026_12)に分割",
-        "西友の対象日は8/30と12/27の2日だけ(2026_08・2026_12 エントリの rule 構成に反映済み。9〜11月分には rule を入れていない)",
-        "対象店舗PDF(ユーザー取得・2026-08-22読解)で看板単位の掲載を確認: プレッセ・フードステーションは東急ストアの節に掲載があり対象(除外を解除、反映済み)。クスリのツルハ・B&D名義の店舗は掲載が無く(旧B&D商圏の店はツルハドラッグ名で掲載)、メディコ21は『コスメ店』3店(松山・北島・緑井)だけの掲載のため、ツルハ側の3看板は保守側の ineligible_banner_ids を維持",
-        "対象店舗PDFの節構成から系列関係を確認: 富士薬品(セイムス)の節にドラッグユタカ・スーパードラッグキリン・ドラッグストアエース・くすりの救命堂、サンドラッグの節にドラッグトップス・ビッグドラッグ・エスエードラッグ・ドラッグ・ユー、西友の節にリヴィン・ザ・モール・サンシャイン西友を含む(merchants.json への反映は不要と判断: リヴィン・ザ・モールはモール名で他テナントも名乗るため登録すると誤一致する。西友の実POIは必ず「西友」を含む(例: 西友リヴィン田無店)ので名称一致で照合され、サンシャイン西友も同様)",
-        "事実の出所はユーザー保存のキャンペーンページHTML(2026-08-22取得。楽天ドメインへはツールでアクセスしていない)+PR TIMESの楽天ペイメント公式リリース。detail_url はPR TIMES(対象店舗の全リストはリリースに無い)",
-        "未収録チェーンの全リストは rakuten_pay_lastsunday_2026_08 の memo 参照"
-      ],
-      "merchant_rules": [
-        {
-          "merchant_id": "tsuruha",
-          "ineligible_banner_ids": [
-            "b_and_d",
-            "kusuri_no_tsuruha",
-            "medico21"
-          ],
-          "ineligible_notes": [
-            "調剤薬局での購入は対象外(ドラッグイレブンはファミリーマート一体型店も対象外)"
-          ]
-        },
-        {
-          "merchant_id": "sundrug",
-          "ineligible_banner_ids": [
-            "dairex"
-          ]
-        },
-        {
-          "merchant_id": "seims",
-          "ineligible_banner_ids": [
-            "american_drug",
-            "drug_smile",
-            "just_drug"
-          ]
-        },
-        {
-          "merchant_id": "daikoku_drug"
-        },
-        {
-          "merchant_id": "beisia"
-        },
-        {
-          "merchant_id": "tokyu_store"
-        }
-      ],
-      "detail_url": "https://prtimes.jp/main/html/rd/p/000000782.000057042.html",
-      "verified_date": "2026-08-22"
-    },
-    {
-      "id": "rakuten_pay_lastsunday_2026_10",
-      "type": "promotion",
-      "benefit_type": "rebate",
-      "store_scope": "managed",
-      "payment_method_id": "rakuten_pay",
-      "name": "対象店舗限定！毎月最終日曜日は楽天ペイのお支払いで最大10%還元(2026/8/30〜2026/12/27)",
-      "display_name": "楽天ペイ×スーパー/ドラッグ",
-      "payment_instruction": "楽天ペイのコード・QR払いまたはセルフ払いで支払う",
-      "rate_base": 10.0,
-      "period_start": "2026-10-25",
-      "period_end": "2026-10-25",
-      "period_total_cap": 2000,
-      "may_end_early": true,
-      "eligible_notes": [
-        "対象は全国のスーパー・ドラッグストア26社(アプリ未収録のチェーンはお店検索・地図に出ない)"
-      ],
-      "ineligible_notes": [
-        "一部対象外の店舗・商品あり",
-        "楽天ペイアプリ内の請求書払い・楽天ポイントカード払いは対象外",
-        "楽天ポイントカード提示によるポイント利用分は対象外"
-      ],
-      "memo": [
-        "「最大10%」はキャンペーン特典分8.5%+楽天ペイ通常還元最大1.5%の合算(通常還元分は支払い元設定で変動。かねひでのみ特典分9.0%+通常還元最大1.0%で合計10%は同じ)",
-        "特典分は期間限定ポイント(進呈から2カ月有効)で支払い日の翌々月末頃に付与。通常還元分は通常ポイント",
-        "対象日1日あたり上限2,000ポイントは period_total_cap に反映済み(単日エントリのため期間上限=1日上限)",
-        "楽天ペイメント「生活応援キャンペーン企画第1弾」。対象日は毎月最終日曜(8/30・9/27・10/25・11/29・12/27)で recurrence では表現できないため、対象日ごとの単日エントリ5件(rakuten_pay_lastsunday_2026_08〜2026_12)に分割",
-        "西友の対象日は8/30と12/27の2日だけ(2026_08・2026_12 エントリの rule 構成に反映済み。9〜11月分には rule を入れていない)",
-        "対象店舗PDF(ユーザー取得・2026-08-22読解)で看板単位の掲載を確認: プレッセ・フードステーションは東急ストアの節に掲載があり対象(除外を解除、反映済み)。クスリのツルハ・B&D名義の店舗は掲載が無く(旧B&D商圏の店はツルハドラッグ名で掲載)、メディコ21は『コスメ店』3店(松山・北島・緑井)だけの掲載のため、ツルハ側の3看板は保守側の ineligible_banner_ids を維持",
-        "対象店舗PDFの節構成から系列関係を確認: 富士薬品(セイムス)の節にドラッグユタカ・スーパードラッグキリン・ドラッグストアエース・くすりの救命堂、サンドラッグの節にドラッグトップス・ビッグドラッグ・エスエードラッグ・ドラッグ・ユー、西友の節にリヴィン・ザ・モール・サンシャイン西友を含む(merchants.json への反映は不要と判断: リヴィン・ザ・モールはモール名で他テナントも名乗るため登録すると誤一致する。西友の実POIは必ず「西友」を含む(例: 西友リヴィン田無店)ので名称一致で照合され、サンシャイン西友も同様)",
-        "事実の出所はユーザー保存のキャンペーンページHTML(2026-08-22取得。楽天ドメインへはツールでアクセスしていない)+PR TIMESの楽天ペイメント公式リリース。detail_url はPR TIMES(対象店舗の全リストはリリースに無い)",
-        "未収録チェーンの全リストは rakuten_pay_lastsunday_2026_08 の memo 参照"
-      ],
-      "merchant_rules": [
-        {
-          "merchant_id": "tsuruha",
-          "ineligible_banner_ids": [
-            "b_and_d",
-            "kusuri_no_tsuruha",
-            "medico21"
-          ],
-          "ineligible_notes": [
-            "調剤薬局での購入は対象外(ドラッグイレブンはファミリーマート一体型店も対象外)"
-          ]
-        },
-        {
-          "merchant_id": "sundrug",
-          "ineligible_banner_ids": [
-            "dairex"
-          ]
-        },
-        {
-          "merchant_id": "seims",
-          "ineligible_banner_ids": [
-            "american_drug",
-            "drug_smile",
-            "just_drug"
-          ]
-        },
-        {
-          "merchant_id": "daikoku_drug"
-        },
-        {
-          "merchant_id": "beisia"
-        },
-        {
-          "merchant_id": "tokyu_store"
-        }
-      ],
-      "detail_url": "https://prtimes.jp/main/html/rd/p/000000782.000057042.html",
-      "verified_date": "2026-08-22"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "rakuten_pay_lastsunday_2026_11",
@@ -762,7 +543,7 @@
         }
       ],
       "detail_url": "https://prtimes.jp/main/html/rd/p/000000782.000057042.html",
-      "verified_date": "2026-08-22"
+      "verified_date": "2026-12-17"
     },
     {
       "id": "aupay_tanuki_lottery",
@@ -784,85 +565,7 @@
         "au/UQ mobileユーザー向けの上乗せ特典(要エントリー)は2026-06-30で終了済み"
       ],
       "detail_url": "https://aupay.auone.jp/contents/lp/tanuki-lottery/index.html",
-      "verified_date": "2026-08-09"
-    },
-    {
-      "id": "kanagawa_kanatoku_2026_06",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "かながわトクトクキャンペーン『かなトク！』（最大20%戻ってくる）",
-      "rate_base": 20.0,
-      "rate_rules": [
-        { "condition": "中小企業・小規模企業の店舗", "rate": 20.0 },
-        { "condition": "大手企業の店舗", "rate": 10.0 }
-      ],
-      "period_start": "2026-06-19",
-      "period_end": "2026-09-06",
-      "per_transaction_cap": 1500,
-      "period_total_cap": 2500,
-      "cap_note": "20%店舗と10%店舗の合算・決済サービスごとに適用",
-      "may_end_early": true,
-      "region": {
-        "name": "神奈川県",
-        "prefecture": "神奈川県"
-      },
-      "ineligible_notes": [
-        "公共料金・タバコ・有価証券/金券類・自動販売機・インターネット販売・移動販売・無人店舗は対象外",
-        "コンビニ・行政機関・金融機関・医療機関/調剤薬局・タクシー・駐車場等は対象外店舗"
-      ],
-      "payment_variants": [
-        {
-          "payment_method_id": "paypay",
-          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
-          "detail_url": "https://paypay.ne.jp/event/kanagawa-pref/",
-          "ineligible_notes": [
-            "キャンペーンツール掲出店以外は対象外（PayPayアプリの「近くのおトク」で確認）"
-          ],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "aupay",
-          "point_currency_id": "aupay_balance",
-          "detail_url": "https://media.aupay.wallet.auone.jp/dominant/lp/202606_kanagawa/",
-          "memo": [
-            "還元はau PAY残高(不課税)",
-            "2026年9月6日23:59に予算上限到達で早期終了(PayPay・au PAY公式ページにて確認)"
-          ],
-          "verified_date": "2026-08-21"
-        },
-        {
-          "payment_method_id": "dpay",
-          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/kanagawa/",
-          "ineligible_notes": ["クーポン利用分は対象外"],
-          "memo": ["還元はdポイント(期間・用途限定)"],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "rakuten_pay",
-          "detail_url": "https://www.kanatokucpn.pref.kanagawa.jp/",
-          "memo": [
-            "還元は楽天ポイント(通常ポイント。2026年11月末日までに付与)"
-          ],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "aeon_pay",
-          "detail_url": "https://www.kanatokucpn.pref.kanagawa.jp/",
-          "memo": [
-            "還元はAEON Pay残高(有効期限なし・キャンペーン終了後翌々月末までに付与)"
-          ],
-          "verified_date": "2026-08-09"
-        },
-        {
-          "payment_method_id": "merpay",
-          "detail_url": "https://www.kanatokucpn.pref.kanagawa.jp/",
-          "memo": [
-            "還元はメルカリポイント(有効期限180日・キャンペーン終了後翌月末までに付与)"
-          ],
-          "verified_date": "2026-08-09"
-        }
-      ]
+      "verified_date": "2026-12-17"
     },
     {
       "id": "gifu_2026_08",
@@ -933,30 +636,6 @@
       ]
     },
     {
-      "id": "takehara_2026_08",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "第7弾 がんばろう竹原！対象店舗で最大20%戻ってくるキャンペーン",
-      "rate_base": 20.0,
-      "period_start": "2026-08-01",
-      "period_end": "2026-09-25",
-      "per_transaction_cap": 1000,
-      "period_total_cap": 10000,
-      "may_end_early": true,
-      "region": {
-        "name": "竹原市",
-        "prefecture": "広島県"
-      },
-      "ineligible_notes": [
-        "本店・本社が竹原市内にあるPayPay加盟店以外は対象外",
-        "コンビニ・病院/医院・調剤薬局・介護施設・保険代理店・公共料金・金券・プリペイドカード・たばこ・市指定ごみ袋等は対象外"
-      ],
-      "payment_variants": [
-        { "payment_method_id": "paypay", "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイントで支払う", "detail_url": "https://www.city.takehara.lg.jp/soshikikarasagasu/sangyoshinkoka/gyomuannai/6/2/2261.html", "verified_date": "2026-09-09" }
-      ]
-    },
-    {
       "id": "yurihonjo_2026_09",
       "type": "municipal",
       "benefit_type": "rebate",
@@ -968,7 +647,7 @@
         { "condition": "大型店(店舗面積1,000㎡超)", "rate": 5.0 }
       ],
       "period_start": "2026-09-01",
-      "period_end": "2026-12-31",
+      "period_end": "2026-11-30",
       "per_transaction_cap": 1000,
       "period_total_cap": 5000,
       "cap_note": "決済サービスごとに適用",
@@ -981,6 +660,9 @@
         "コンビニ・医療機関・薬局・風俗営業等は対象外店舗",
         "インターネット販売・有価証券/商品券/切手・タバコ・電子マネーチャージ・分割決済は対象外"
       ],
+      "memo": [
+        "予算上限到達のため2026-11-30 23:59で早期終了(市公式ページの2026-12-01更新で確認。特設サイト yurihonjo-cashless.jp も確認)"
+      ],
       "payment_variants": [
         {
           "payment_method_id": "dpay",
@@ -988,7 +670,7 @@
           "memo": [
             "還元はdポイント(期間・用途限定。利用決済月の翌月末以降に進呈・有効期限は進呈から6か月)"
           ],
-          "verified_date": "2026-08-22"
+          "verified_date": "2026-12-17"
         },
         {
           "payment_method_id": "aupay",
@@ -997,7 +679,7 @@
           "memo": [
             "還元はau PAY残高(不課税。支払い月の翌月末頃までに反映)。特設サイトの消費者向けページ(yurihonjo-cashless.jp/forcustomer/)で2026-08-22確認"
           ],
-          "verified_date": "2026-08-22"
+          "verified_date": "2026-12-17"
         },
         {
           "payment_method_id": "rakuten_pay",
@@ -1006,241 +688,20 @@
             "還元は楽天ポイント(通常ポイント。2027年2月末頃までに進呈)",
             "楽天ペイ側のキャンペーンページは2026-08-26時点で未公開(9/1開始)。サービス既定注記(municipal_defaults)は楽天ペイ公式FAQ「地域限定還元キャンペーン」の共通ルール準拠で、公開後に個別ページと照合する"
           ],
-          "verified_date": "2026-08-22"
+          "verified_date": "2026-12-17"
         },
         {
           "payment_method_id": "aeon_pay",
           "detail_url": "https://yurihonjo-cashless.jp/",
           "memo": ["還元はAEON Pay残高(2027年2月末頃までに反映)"],
-          "verified_date": "2026-08-22"
+          "verified_date": "2026-12-17"
         },
         {
           "payment_method_id": "paypay",
           "detail_url": "https://paypay.ne.jp/notice/20260715/cp-jichitai/",
-          "verified_date": "2026-08-21"
+          "verified_date": "2026-12-17"
         }
       ]
-    },
-    {
-      "id": "makurazaki_2026_09",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "枕崎市キャッシュレスキャンペーン第6弾！",
-      "rate_base": 20.0,
-      "period_start": "2026-09-01",
-      "period_end": "2026-09-30",
-      "per_transaction_cap": 6000,
-      "period_total_cap": 12000,
-      "cap_note": "決済サービスごとに適用",
-      "may_end_early": true,
-      "region": {
-        "name": "枕崎市",
-        "prefecture": "鹿児島県"
-      },
-      "ineligible_notes": ["枕崎市が指定する市内の対象店舗以外は対象外"],
-      "payment_variants": [
-        {
-          "payment_method_id": "dpay",
-          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/makurazaki_06/",
-          "memo": ["還元はdポイント(通常。10月末以降順次進呈)"],
-          "verified_date": "2026-08-22"
-        },
-        {
-          "payment_method_id": "aupay",
-          "point_currency_id": "aupay_balance",
-          "detail_url": "https://www.city.makurazaki.lg.jp/soshiki/kikaku/29581.html",
-          "memo": [
-            "還元はau PAY残高(10月末頃までに一括付与)。枕崎市公式で2026-08-22確認"
-          ],
-          "verified_date": "2026-08-22"
-        },
-        {
-          "payment_method_id": "rakuten_pay",
-          "detail_url": "https://www.city.makurazaki.lg.jp/soshiki/kikaku/29581.html",
-          "memo": ["還元は楽天ポイント(通常ポイント。11月末日までに進呈)"],
-          "verified_date": "2026-08-22"
-        },
-        {
-          "payment_method_id": "paypay",
-          "detail_url": "https://paypay.ne.jp/notice/20260715/cp-jichitai/",
-          "verified_date": "2026-08-21"
-        }
-      ]
-    },
-    {
-      "id": "asaka_2026_09",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "朝霞のお店を応援しよう！～最大15％戻ってくるキャンペーン～",
-      "rate_base": 15.0,
-      "period_start": "2026-09-28",
-      "period_end": "2026-10-27",
-      "per_transaction_cap": 1500,
-      "period_total_cap": 6000,
-      "may_end_early": true,
-      "region": {
-        "name": "朝霞市",
-        "prefecture": "埼玉県"
-      },
-      "ineligible_notes": [
-        "朝霞市内の中規模・小規模PayPay加盟店のうち指定店舗以外は対象外"
-      ],
-      "payment_variants": [
-        { "payment_method_id": "paypay", "detail_url": "https://paypay.ne.jp/event/saitama-asaka-city-20260928/", "verified_date": "2026-09-09" }
-      ]
-    },
-    {
-      "id": "ama_2026_09",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "市内事業者応援！あまトク！キャッシュレスキャンペーン",
-      "rate_base": 10.0,
-      "period_start": "2026-09-01",
-      "period_end": "2026-09-30",
-      "per_transaction_cap": 1000,
-      "period_total_cap": 4000,
-      "may_end_early": true,
-      "region": {
-        "name": "あま市",
-        "prefecture": "愛知県"
-      },
-      "ineligible_notes": ["あま市とPayPayが指定する市内加盟店以外は対象外"],
-      "payment_variants": [
-        { "payment_method_id": "paypay", "detail_url": "https://paypay.ne.jp/event/aichi-ama-city-20260901/", "verified_date": "2026-09-09" }
-      ]
-    },
-    {
-      "id": "kimino_2026_09",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "第5弾！星ふるさと紀美野町 対象店舗で最大25％戻ってくるキャンペーン！",
-      "rate_base": 25.0,
-      "period_start": "2026-09-01",
-      "period_end": "2026-10-31",
-      "per_transaction_cap": 2500,
-      "period_total_cap": 5000,
-      "may_end_early": true,
-      "region": {
-        "name": "紀美野町",
-        "prefecture": "和歌山県"
-      },
-      "ineligible_notes": ["紀美野町とPayPayが指定する町内加盟店以外は対象外"],
-      "payment_variants": [
-        { "payment_method_id": "paypay", "detail_url": "https://paypay.ne.jp/event/wakayama-kimino-town-20260901/", "verified_date": "2026-09-09"}
-      ]
-    },
-    {
-      "id": "toyota_2026_08",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "豊田まちなか d払い最大20%還元キャンペーン",
-      "rate_base": 20.0,
-      "period_start": "2026-08-07",
-      "period_end": "2026-10-25",
-      "per_transaction_cap": 2000,
-      "period_total_cap": 10000,
-      "may_end_early": true,
-      "region": {
-        "name": "豊田市",
-        "prefecture": "愛知県"
-      },
-      "ineligible_notes": ["豊田市中心市街地(まちなかエリア)の対象店舗以外は対象外"],
-      "memo": [
-        "主催は豊田市中心市街地まちなか宣伝会議(商店街組織)。市全域ではなく中心市街地限定だが、店舗一覧が公表されておらず店舗特定ができないため municipal + external で収録(分類はレビュー対象)",
-        "還元はdポイント(期間・用途限定)",
-        "出典はドコモの2026-07-17プレスリリース(8月開始のdポイント/d払い自治体キャンペーン)。専用キャンペーンページが公開されたら detail_url を差し替える"
-      ],
-      "payment_variants": [
-        {"payment_method_id": "dpay", "detail_url": "https://prtimes.jp/main/html/rd/p/000000863.000118641.html", "verified_date": "2026-09-09"}
-      ]
-    },
-    {
-      "id": "tono_2026_10",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "くらし応援！遠野市PayPayポイントキャンペーン（第2弾）",
-      "rate_base": 20.0,
-      "period_start": "2026-10-01",
-      "period_end": "2026-10-19",
-      "per_transaction_cap": 2000,
-      "period_total_cap": 5000,
-      "cap_note": "上限は1か月ごとに適用(1か月あたり5,000円相当)。2026-10-19で早期終了したため実質1か月分",
-      "may_end_early": true,
-      "region": {
-        "name": "遠野市",
-        "prefecture": "岩手県"
-      },
-      "ineligible_notes": [
-        "遠野市とPayPayが対象店舗として指定する市内加盟店以外は対象外"
-      ],
-      "memo": [
-        "公式の上限表記は他自治体の「期間あたり」と異なり「1カ月あたり5,000ポイント」。当初は2か月開催で期間上限10,000円相当の予定だったが、早期終了により実質1か月分の5,000円相当となった",
-        "第1弾(2026-06-01〜07-31・最大20%)は2026-06-26で早期終了",
-        "対象決済手段はPayPayのみ公表(遠野市公式の第2弾ページは未公開。他サービスの参画有無は要確認)",
-        "還元はPayPayポイント(支払日から30日後を目安に付与)",
-        "2026-10-13付のPayPayお知らせで早期終了を確認。付与総額が上限に達する見込みとなり、2026-10-19 23:59で終了(当初は11-30まで)"
-      ],
-      "payment_variants": [
-        {
-          "payment_method_id": "paypay",
-          "payment_instruction": "PayPay残高・PayPayクレジット・PayPay商品券で支払う",
-          "detail_url": "https://paypay.ne.jp/event/iwate-tono-city-20261001/",
-          "memo": ["PayPayお知らせページ(2026-08-07付)で対象は残高・PayPayクレジット・PayPay商品券と明記(他自治体と異なりPayPay商品券が対象)。早期終了の告知は https://paypay.ne.jp/notice/20261013/cp-iwate-tono-city/ を参照"],
-          "verified_date": "2026-10-23"
-        }
-      ]
-    },
-    {
-      "id": "aupay_biccamera_coupon_2026_09c",
-      "type": "promotion",
-      "benefit_type": "discount",
-      "store_scope": "managed",
-      "payment_method_id": "aupay",
-      "name": "ビックカメラの対象店舗で使える au PAY 1,000円割引クーポン(第3期)",
-      "payment_instruction": "au PAYアプリで事前にクーポンを獲得し、コード支払いで支払う",
-      "discount_amount": 1000,
-      "period_start": "2026-09-18",
-      "period_end": "2026-09-24",
-      "min_purchase": 10000,
-      "ineligible_notes": ["事前にクーポンの獲得が必要(支払い後のクーポン利用は不可)", "金券類など一部対象外の商品あり"],
-      "memo": [
-        "4期間に分けて対象店舗を入れ替えて開催(第1期9/4〜9/7は終了済みのため未収録)。期ごとに1エントリ",
-        "公式は「その他の店舗および『ビックカメラ・ドットコム』ではご利用いただけません」と明記(list_is_exhaustive)"
-      ],
-      "merchant_rules": [
-        {"merchant_id": "biccamera", "official_store_list": {"eligible_stores": ["新宿西口店", "大宮西口そごう店", "立川店", "相模大野駅店", "ららぽーと愛知東郷店", "広島駅前店", "天神1号館", "天神2号館"], "list_is_exhaustive": true, "updated_date": "2026-09-01", "date_is_official": true, "source_url": "https://aupay-cp.auone.jp/202609_biccamera/"}}
-      ],
-      "detail_url": "https://aupay-cp.auone.jp/202609_biccamera/",
-      "verified_date": "2026-09-09"
-    },
-    {
-      "id": "aupay_biccamera_coupon_2026_09d",
-      "type": "promotion",
-      "benefit_type": "discount",
-      "store_scope": "managed",
-      "payment_method_id": "aupay",
-      "name": "ビックカメラの対象店舗で使える au PAY 1,000円割引クーポン(第4期)",
-      "payment_instruction": "au PAYアプリで事前にクーポンを獲得し、コード支払いで支払う",
-      "discount_amount": 1000,
-      "period_start": "2026-09-25",
-      "period_end": "2026-09-28",
-      "min_purchase": 10000,
-      "ineligible_notes": ["事前にクーポンの獲得が必要(支払い後のクーポン利用は不可)", "金券類など一部対象外の商品あり"],
-      "memo": [
-        "4期間に分けて対象店舗を入れ替えて開催(第1期9/4〜9/7は終了済みのため未収録)。期ごとに1エントリ",
-        "公式は「その他の店舗および『ビックカメラ・ドットコム』ではご利用いただけません」と明記(list_is_exhaustive)"
-      ],
-      "merchant_rules": [
-        {"merchant_id": "biccamera", "official_store_list": {"eligible_stores": ["池袋本店", "新宿東口店", "新宿西口店", "大宮西口そごう店", "赤坂見附駅店", "立川店", "相模大野駅店", "イオンモール松本店", "浜松店", "名古屋駅西店", "岡山駅前店", "天神1号館"], "list_is_exhaustive": true, "updated_date": "2026-09-01", "date_is_official": true, "source_url": "https://aupay-cp.auone.jp/202609_biccamera/"}}
-      ],
-      "detail_url": "https://aupay-cp.auone.jp/202609_biccamera/",
-      "verified_date": "2026-09-09"
     },
     {
       "id": "miyakojima_2026_10",
@@ -1250,7 +711,7 @@
       "name": "宮古島市キャッシュレス還元キャンペーン",
       "rate_base": 25.0,
       "period_start": "2026-10-01",
-      "period_end": "2026-12-31",
+      "period_end": "2026-11-28",
       "per_transaction_cap": 2000,
       "period_total_cap": 8000,
       "may_end_early": true,
@@ -1258,35 +719,49 @@
         "name": "宮古島市",
         "prefecture": "沖縄県"
       },
-      "ineligible_notes": ["宮古島市とPayPayが指定する市内加盟店以外は対象外"],
-      "memo": ["専用キャンペーンページが公開されたら detail_url を差し替える"],
-      "payment_variants": [
-        {"payment_method_id": "paypay", "detail_url": "https://paypay.ne.jp/notice/20260831/cp-jichitai/", "verified_date": "2026-09-09"}
-      ]
-    },
-    {
-      "id": "miyakonojo_2026_10",
-      "type": "municipal",
-      "benefit_type": "rebate",
-      "store_scope": "external",
-      "name": "中心市街地の対象店舗で最大15％ポイント付与！ 都城商工会議所まちなか回遊キャンペーン（第5弾）",
-      "rate_base": 15.0,
-      "period_start": "2026-10-01",
-      "period_end": "2026-10-31",
-      "per_transaction_cap": 1000,
-      "period_total_cap": 1500,
-      "may_end_early": true,
-      "region": {
-        "name": "都城市",
-        "prefecture": "宮崎県"
-      },
-      "ineligible_notes": ["都城市中心市街地(まちなかエリア)の対象店舗以外は対象外"],
+      "ineligible_notes": [
+        "宮古島市内のキャンペーンポスター掲出店以外は対象外(全国チェーン等の小売店は対象外)",
+        "タバコの購入は対象外(一部の対象外商品・サービスがある)"
+      ],
       "memo": [
-        "都城商工会議所主催。市全域ではなく中心市街地まちなかエリア限定だが、店舗一覧が公表されておらず店舗特定ができないため municipal + external で収録(toyota_2026_08と同様)",
-        "専用キャンペーンページが公開されたら detail_url を差し替える"
+        "予算上限到達のため2026-11-28 23:59で早期終了(当初の終了予定は2026-12-31。市特設サイト・市ガイドで確認)",
+        "対象決済はPayPay・au PAY・d払いの3サービス"
       ],
       "payment_variants": [
-        {"payment_method_id": "paypay", "detail_url": "https://paypay.ne.jp/notice/20260831/cp-jichitai/", "verified_date": "2026-09-09"}
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/event/okinawa-miyakojima-city/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外",
+            "オンラインショップ・自動販売機/券売機・他社アプリでの支払いは対象外",
+            "決済の分割払いは対象外"
+          ],
+          "memo": [
+            "還元はPayPayポイント(支払日の翌日から起算して30日後)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "aupay",
+          "point_currency_id": "aupay_balance",
+          "detail_url": "https://media.aupay.wallet.auone.jp/dominant/lp/202610_miyakojima/",
+          "memo": [
+            "還元はau PAY残高(10月分は11月末、11月分は12月末頃に還元)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "dpay",
+          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/okinawa_02/",
+          "ineligible_notes": [
+            "d払い(ネット)・d払いタッチ・クーポンでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はdポイント(期間・用途限定。利用決済月の翌月末以降に進呈)"
+          ],
+          "verified_date": "2026-12-17"
+        }
       ]
     },
     {
@@ -1441,14 +916,22 @@
       ],
       "memo": [
         "第6弾(d払い)。率・上限・対象店舗の考え方は市の事業概要で確認(1回500円相当・期間3,000円相当)",
-        "d払いの詳細(対象となる取引・支払方法・正式名称)は市HPで開始前に公表予定。公開後に detail_url と注記を照合する",
+        "d払いの詳細(対象となる取引・支払方法)はd払い公式ページで公表済み(2026-12-17確認)。detail_url と注記を照合済み",
         "市外在住でも対象(回線契約の有無も問わない)"
       ],
       "payment_variants": [
         {
           "payment_method_id": "dpay",
-          "detail_url": "https://www.city.hirakata.osaka.jp/0000052840.html",
-          "verified_date": "2026-10-23"
+          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/hirakata_03/",
+          "ineligible_notes": [
+            "d払いのクーポン利用分は対象外",
+            "d払い(ネット)・d払いタッチでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はdポイント(期間・用途限定。利用決済月の翌月末に進呈予定)",
+            "一部店舗は2026年12月16日から対象"
+          ],
+          "verified_date": "2026-12-17"
         }
       ]
     },
@@ -1480,7 +963,7 @@
         {
           "payment_method_id": "aupay",
           "detail_url": "https://www.city.hirakata.osaka.jp/0000052840.html",
-          "verified_date": "2026-10-23"
+          "verified_date": "2026-12-17"
         }
       ]
     },
@@ -1511,7 +994,7 @@
         "還元はPayPayポイント(2027年3月末までの順次付与)",
         "1回の支払いあたりの付与上限はPayPay決済額の66.5％(他施策との合算上限)",
         "対象商品は公式のJANコード一覧で判定。対象ブランド内にも例外店舗があるため、購入前に公式の店舗リストを確認する",
-        "対象店舗の看板列挙を公式ページ(2026-10-24確認)と merchants.json の banners で突き合わせ済み。スギヤマ薬品・セキ薬品は公式の対象看板がそれぞれドラッグスギヤマ・ドラッグストアセキのみのため banner_ids で限定"
+        "対象店舗の看板列挙を公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み。スギヤマ薬品・セキ薬品は公式の対象看板がそれぞれドラッグスギヤマ・ドラッグストアセキのみのため banner_ids で限定"
       ],
       "merchant_rules": [
         {
@@ -1576,7 +1059,647 @@
         }
       ],
       "detail_url": "https://paypay.ne.jp/event/retail-sunstar-20261016/",
-      "verified_date": "2026-10-24"
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_sirok_norganic_2026_12",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "ツルハグループ・ウエルシアグループでNオーガニック対象商品の購入で最大20％戻ってくるキャンペーン",
+      "display_name": "Nオーガニック×ツルハ/ウエルシア",
+      "rate_base": 20.0,
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-31",
+      "min_purchase": 4000,
+      "period_total_cap": 6000,
+      "product_scope": {
+        "label": "Nオーガニック対象商品"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年2月1日時点で購買情報利用設定が「同意しない」の場合は付与されない"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年3月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "welcia"
+        },
+        {
+          "merchant_id": "tsuruha"
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-sirok-20261201/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_shiseido_20261201",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "対象の店舗でエリクシール・マキアージュ・アベンヌ各種対象商品を購入すると最大10％戻ってくるキャンペーン",
+      "display_name": "資生堂×ツルハ",
+      "rate_base": 10.0,
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "min_purchase": 5000,
+      "period_total_cap": 20000,
+      "product_scope": {
+        "label": "エリクシール・マキアージュ・アベンヌ各種対象商品"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年1月5日時点で購買情報利用設定が「同意しない」の場合は付与されない"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年2月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "tsuruha",
+          "ineligible_banner_ids": [
+            "b_and_d",
+            "kusuri_no_tsuruha",
+            "medico21"
+          ],
+          "ineligible_notes": [
+            "調剤専門店、およびインターネット販売・ファミリーマート一体型のドラッグイレブン店舗は対象外"
+          ]
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-shiseido-20261201/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_kose_20261201",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "対象の店舗でONE BY KOSÉ・雪肌精ブライトニングシリーズ各種対象商品を購入すると最大10％戻ってくるキャンペーン",
+      "display_name": "コーセー×ツルハ",
+      "rate_base": 10.0,
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "min_purchase": 3000,
+      "period_total_cap": 20000,
+      "product_scope": {
+        "label": "ONE BY KOSÉ・雪肌精ブライトニングシリーズ対象商品各種"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年1月5日時点で購買情報利用設定が「同意しない」の場合は付与されない"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年2月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "tsuruha",
+          "ineligible_banner_ids": [
+            "b_and_d",
+            "kusuri_no_tsuruha",
+            "medico21"
+          ],
+          "ineligible_notes": [
+            "調剤専門店、およびインターネット販売・ファミリーマート一体型のドラッグイレブン店舗は対象外"
+          ]
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-kose-20261201/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_asahikasei_20261201",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "ツルハグループ、ウエルシアグループで旭化成ホームプロダクツ各種商品をPayPayで支払うと最大20％戻ってくるキャンペーン",
+      "display_name": "旭化成×ツルハ/ウエルシア",
+      "rate_base": 20.0,
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-31",
+      "min_purchase": 500,
+      "period_total_cap": 1000,
+      "product_scope": {
+        "label": "サランラップ・ジップロック・クックパー・リード・ズビズバ各種対象商品"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年2月1日時点で購買情報利用設定が「同意しない」の場合は付与されない"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年3月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "welcia"
+        },
+        {
+          "merchant_id": "tsuruha"
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-asahikasei-20261201/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_asahikasei_20261116",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "マツモトキヨシ、ココカラファインで旭化成ホームプロダクツ各種商品をPayPayで支払うと最大20％戻ってくるキャンペーン",
+      "display_name": "旭化成×マツキヨ/ココカラ",
+      "rate_base": 20.0,
+      "period_start": "2026-11-16",
+      "period_end": "2027-01-15",
+      "min_purchase": 500,
+      "period_total_cap": 1000,
+      "product_scope": {
+        "label": "サランラップ・ジップロック・クックパー・リード・ズビズバ各種対象商品"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年1月18日時点で購買情報利用設定が「同意しない」の場合は付与されない"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年3月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み",
+        "ツルハグループ・ウエルシアグループ向けには同商品の別キャンペーン(paypay_asahikasei_20261201)を収録"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "matsukiyo"
+        },
+        {
+          "merchant_id": "cocokara_fine"
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-asahikasei-20261116/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "paypay_taihoyakuhinkogyo_20261201",
+      "type": "promotion",
+      "benefit_type": "rebate",
+      "store_scope": "managed",
+      "payment_method_id": "paypay",
+      "payment_instruction": "PayPayアプリ(残高の種類やクレジットカード支払いを問わない)またはPayPayデビットで支払う",
+      "name": "チオビタ・ドリンクをPayPayで支払うと最大10％戻ってくるキャンペーン",
+      "display_name": "大正製薬×ドラッグ14チェーン",
+      "rate_base": 10.0,
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "min_purchase": 700,
+      "period_total_cap": 1000,
+      "product_scope": {
+        "label": "チオビタ・ドリンク各種(青いラベルのみ)"
+      },
+      "ineligible_notes": [
+        "お店のQRコードを自分で読み取るスキャン支払いの店舗・レジは対象外",
+        "公式の対象外店舗一覧に掲載のある店舗は対象外",
+        "2027年1月5日時点で購買情報利用設定が「同意しない」の場合は付与されない",
+        "キャンペーン告知物の掲出店以外は対象外"
+      ],
+      "memo": [
+        "最低購入額は対象商品の合計額に対する条件(1回のお会計・税込)",
+        "還元はPayPayポイント(2027年2月末までに順次付与)",
+        "1回の支払いあたりの付与上限はPayPay決済額の66.5%(他施策との合算上限)",
+        "対象商品は公式のJANコード一覧で判定",
+        "対象店舗・看板の列挙は公式ページ(2026-12-17確認)と merchants.json の banners で突き合わせ済み"
+      ],
+      "merchant_rules": [
+        {
+          "merchant_id": "welcia"
+        },
+        {
+          "merchant_id": "kirindo",
+          "ineligible_notes": [
+            "調剤薬局、および調剤薬局側レジでの購入は対象外"
+          ]
+        },
+        {
+          "merchant_id": "kusuri_no_aoki"
+        },
+        {
+          "merchant_id": "create_sd"
+        },
+        {
+          "merchant_id": "sundrug"
+        },
+        {
+          "merchant_id": "sugi_pharmacy"
+        },
+        {
+          "merchant_id": "chubu_yakuhin"
+        },
+        {
+          "merchant_id": "tsuruha"
+        },
+        {
+          "merchant_id": "seims",
+          "ineligible_banner_ids": [
+            "just_drug"
+          ]
+        },
+        {
+          "merchant_id": "matsukiyo"
+        },
+        {
+          "merchant_id": "cocokara_fine"
+        },
+        {
+          "merchant_id": "yakuodo"
+        },
+        {
+          "merchant_id": "kawachi_yakuhin"
+        },
+        {
+          "merchant_id": "shinseido_yakkyaku"
+        }
+      ],
+      "detail_url": "https://paypay.ne.jp/event/retail-taihoyakuhinkogyo-20261201/",
+      "verified_date": "2026-12-17"
+    },
+    {
+      "id": "inashiki_2026_12",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "地域でがんばるお店を応援！対象のキャッシュレスで最大20%還元",
+      "rate_base": 20.0,
+      "rate_rules": [
+        {
+          "condition": "中小企業・小規模事業者の店舗",
+          "rate": 20.0
+        },
+        {
+          "condition": "大手企業の店舗",
+          "rate": 10.0
+        }
+      ],
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-27",
+      "per_transaction_cap": 1000,
+      "period_total_cap": 4000,
+      "cap_note": "20%店舗と10%店舗の合算・決済サービスごとに適用",
+      "may_end_early": true,
+      "region": {
+        "name": "稲敷市",
+        "prefecture": "茨城県"
+      },
+      "ineligible_notes": [
+        "稲敷市内の対象店舗以外は対象外",
+        "コンビニ・公共施設・保険医療機関/薬局・風俗営業店は対象外",
+        "税金・公共料金・振込手数料、有価証券/商品券/切手/印紙/プリペイドカード等、保険適用分、たばこ、不動産関連、宗教/政治/公序良俗に関する取引は対象外"
+      ],
+      "memo": [
+        "対象決済はPayPay・au PAY・d払い・楽天ペイの4サービス。市公式ページ(2026-12-17確認)で確認"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/event/ibaraki-inashiki-city/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外",
+            "オンラインショップ・自動販売機/券売機・他社アプリでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はPayPayポイント(支払いの翌日から起算して30日後)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "aupay",
+          "point_currency_id": "aupay_balance",
+          "detail_url": "https://media.aupay.wallet.auone.jp/dominant/lp/202612_inashiki/",
+          "memo": [
+            "還元はau PAY残高"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "dpay",
+          "detail_url": "https://service.smt.docomo.ne.jp/keitai_payment/campaign/dpay_ouen/inashiki_02/",
+          "ineligible_notes": [
+            "d払い(ネット)・d払いタッチ・クーポンでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はdポイント(通常ポイント。利用決済月の翌月末に進呈)",
+            "一部店舗は2026年12月16日から対象"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "rakuten_pay",
+          "detail_url": "https://www.city.inashiki.lg.jp/page/page011662.html",
+          "memo": [
+            "楽天ペイ側の個別キャンペーンページは未確認のため市公式ページを出典とする"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "kanuma_2026_12",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "令和8年度 鹿沼市キャッシュレスキャンペーン",
+      "rate_base": 20.0,
+      "period_start": "2026-12-05",
+      "period_end": "2026-12-25",
+      "per_transaction_cap": 2000,
+      "period_total_cap": 2000,
+      "cap_note": "決済サービスごとに適用",
+      "may_end_early": true,
+      "region": {
+        "name": "鹿沼市",
+        "prefecture": "栃木県"
+      },
+      "ineligible_notes": [
+        "鹿沼市内の中小企業・小規模事業者の対象店舗以外は対象外(コンビニ・大手チェーン・フランチャイズ店は対象外)",
+        "公共料金・収納代行・金券/チケット・寄付・保険・金融・病院・たばこ・保険診療・不動産・インターネット販売・公序良俗に関する取引は対象外"
+      ],
+      "memo": [
+        "対象決済はau PAY・d払い・PayPay・楽天ペイの4サービス。市公式ページ(2026-12-17確認)で確認"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "aupay",
+          "point_currency_id": "aupay_balance",
+          "detail_url": "https://media.aupay.wallet.auone.jp/dominant/lp/202612_kanuma/",
+          "memo": [
+            "還元はau PAY残高(2027年1月末頃)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "dpay",
+          "detail_url": "https://www.city.kanuma.tochigi.jp/0528/info-0000010468-0.html",
+          "ineligible_notes": [
+            "d払い(ネット)・d払いタッチ・クーポンでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はdポイント(通常ポイント。利用決済月の翌月末に進呈)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/event/tochigi-kanuma-city-20261205/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外",
+            "オンラインショップ・自動販売機/券売機・他社アプリでの支払いは対象外"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "rakuten_pay",
+          "detail_url": "https://www.city.kanuma.tochigi.jp/0528/info-0000010468-0.html",
+          "memo": [
+            "還元は楽天ポイント(通常ポイント。2027年2月末頃までに進呈)"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "sakura_2026_12",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "さくら市のお店を応援しよう！PayPayで最大20%戻ってくるキャンペーン！",
+      "rate_base": 20.0,
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-05",
+      "per_transaction_cap": 2000,
+      "period_total_cap": 10000,
+      "may_end_early": true,
+      "region": {
+        "name": "さくら市",
+        "prefecture": "栃木県"
+      },
+      "ineligible_notes": [
+        "さくら市内のキャンペーンポスター・のぼり掲出店以外は対象外",
+        "公共機関・医療機関・調剤薬局・金券ショップ・コンビニ・大企業は対象外店舗(さくらブランド提供飲食店は除く)",
+        "たばこ・オンラインショップ・自動販売機/券売機・他社アプリでの支払いは対象外"
+      ],
+      "memo": [
+        "第5弾のキャンペーン。対象決済はPayPayのみ",
+        "還元はPayPayポイント(支払日の翌日から起算して30日後)",
+        "PayPayステップとの重複適用はなし(付与率の合算上限66.5%)"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/event/tochigi-sakura-city-20261201/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "uenohara_2026_12",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "ともに頑張ろう上野原！最大25％戻ってくるキャンペーン第5弾",
+      "rate_base": 25.0,
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-31",
+      "per_transaction_cap": 2500,
+      "period_total_cap": 5000,
+      "cap_note": "上限は1か月ごとに適用",
+      "may_end_early": true,
+      "region": {
+        "name": "上野原市",
+        "prefecture": "山梨県"
+      },
+      "ineligible_notes": [
+        "上野原市内のキャンペーンポスター掲出店以外は対象外",
+        "スーパー・大手フランチャイズコンビニ・大手チェーン・ドラッグストア・ホームセンター・ガソリンスタンド等は対象外店舗",
+        "たばこを含む購入・オンラインショップ・自動販売機/券売機・他社アプリでの支払いは対象外"
+      ],
+      "memo": [
+        "第5弾のキャンペーン。対象決済はPayPayのみ",
+        "還元はPayPayポイント(支払日の翌日から起算して30日後)",
+        "PayPayステップとの重複適用はなし"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/event/yamanashi-uenohara-city-20261201/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "akita_2027_01",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "秋田の食を応援！最大30％戻ってくる！秋田市キャッシュレスキャンペーン！",
+      "rate_base": 30.0,
+      "period_start": "2027-01-04",
+      "period_end": "2027-01-31",
+      "per_transaction_cap": 6000,
+      "period_total_cap": 6000,
+      "cap_note": "決済サービスごとに適用",
+      "may_end_early": true,
+      "region": {
+        "name": "秋田市",
+        "prefecture": "秋田県"
+      },
+      "ineligible_notes": [
+        "秋田市内の飲食店・食料品小売店のうち市が指定した対象店舗以外は対象外(スーパー・コンビニ・ドラッグストア等は対象外)",
+        "インターネット販売等の実店舗外での決済、風俗営業店、公共施設の入場料・公共料金・税金は対象外",
+        "たばこ、有価証券等/郵便切手/印紙/証紙/商品券/プリペイドカード/宝くじ等、保険料/介護保険一部負担金、自動販売機での支払いは対象外",
+        "テーブル決済・モバイルオーダーは対象外となる場合がある"
+      ],
+      "memo": [
+        "対象決済はPayPay・au PAY・d払い・AEON Pay・メルペイの5サービス(コード決済に限る)",
+        "市公式ページには1決済あたりの上限額なしとの記載がある一方、特設サイトには1回あたりの上限記載があり表記に相違がある(期間上限が同額のため実質は期間上限に従う。要確認)",
+        "対象は秋田市内の飲食店・食料品小売店"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/notice/20261113/cp-jichitai/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外"
+          ],
+          "memo": [
+            "還元はPayPayポイント(支払日の翌日から起算して30日後)",
+            "PayPay個別キャンペーンページは2026-12-17時点で未公開のため自治体向けお知らせを出典とする"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "aupay",
+          "point_currency_id": "aupay_balance",
+          "detail_url": "https://akitacity-cashless.jp/",
+          "memo": [
+            "還元はau PAY残高(2027年2月末頃までに一括付与)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "dpay",
+          "detail_url": "https://akitacity-cashless.jp/",
+          "ineligible_notes": [
+            "d払い(ネット)・d払いタッチ・クーポンでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はdポイント(通常ポイント。利用決済月の翌月末以降に順次進呈)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "aeon_pay",
+          "detail_url": "https://akitacity-cashless.jp/",
+          "ineligible_notes": [
+            "WAON POINT進呈対象外カードを登録したAEON Payでの支払いは対象外"
+          ],
+          "memo": [
+            "還元はAEON Pay残高(2027年3月末頃までに付与)"
+          ],
+          "verified_date": "2026-12-17"
+        },
+        {
+          "payment_method_id": "merpay",
+          "detail_url": "https://akitacity-cashless.jp/",
+          "ineligible_notes": [
+            "メルカード・メルペイ(iD)での支払いは対象外"
+          ],
+          "memo": [
+            "還元はメルカリポイント(2027年2月末頃までに順次付与)"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "ishioka_2027_01",
+      "type": "municipal",
+      "benefit_type": "rebate",
+      "store_scope": "external",
+      "name": "PayPayを使って石岡でお買い物！最大10％戻ってくるキャンペーン",
+      "rate_base": 10.0,
+      "period_start": "2027-01-09",
+      "period_end": "2027-02-13",
+      "per_transaction_cap": 2000,
+      "period_total_cap": 10000,
+      "may_end_early": true,
+      "region": {
+        "name": "石岡市",
+        "prefecture": "茨城県"
+      },
+      "ineligible_notes": [
+        "石岡市内の市とPayPayが指定したキャンペーンポスター掲出店以外は対象外",
+        "大手食品スーパー・ドラッグストア・コンビニ・風俗営業等の公序良俗や事業趣旨に適さない業種は対象外"
+      ],
+      "memo": [
+        "第5弾のキャンペーン。対象決済はPayPayのみ",
+        "還元はPayPayポイント(支払日の翌日から起算して30日後)",
+        "PayPayステップとの重複適用はなし(付与率の合算上限66.5%)",
+        "PayPay個別キャンペーンページおよび市公式ページは2026-12-17時点で未公開のため、PayPay自治体向けお知らせを出典とする"
+      ],
+      "payment_variants": [
+        {
+          "payment_method_id": "paypay",
+          "payment_instruction": "PayPay残高・PayPayクレジット・PayPayポイント・PayPayデビットで支払う",
+          "detail_url": "https://paypay.ne.jp/notice/20261130/cp-jichitai/",
+          "ineligible_notes": [
+            "PayPay商品券・他社カード利用券の利用分は対象外"
+          ],
+          "verified_date": "2026-12-17"
+        }
+      ]
     }
 ]
 }

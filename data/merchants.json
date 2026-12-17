@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-10-24",
+  "updated_at": "2026-12-17",
 
   "yolp_config": {
     "gc_groups": [
@@ -309,6 +309,17 @@
       "banners": [
         { "id": "super_city_asahi", "name": "スーパーシティアサヒ", "reading": "すーぱーしてぃあさひ" }
       ] },
-    {"id": "cainz", "name": "カインズ", "reading": "かいんず", "aliases": ["CAINZ", "CAINZ Mobile Store"], "category": "ホームセンター", "yolp_search": "keyword", "yolp_keyword": "カインズ"}
+    {"id": "cainz", "name": "カインズ", "reading": "かいんず", "aliases": ["CAINZ", "CAINZ Mobile Store"], "category": "ホームセンター", "yolp_search": "keyword", "yolp_keyword": "カインズ"},
+    {"id": "kusuri_no_aoki", "name": "クスリのアオキ", "reading": "くすりのあおき", "aliases": [], "category": "ドラッグストア",
+      "banners": [
+        { "id": "super_no_aoki", "name": "スーパーのアオキ", "reading": "すーぱーのあおき" }
+      ] },
+    {"id": "yakuodo", "name": "薬王堂", "reading": "やくおうどう", "aliases": [], "category": "ドラッグストア"},
+    {"id": "shinseido_yakkyaku", "name": "新生堂薬局", "reading": "しんせいどうやっきょく", "aliases": [], "category": "ドラッグストア",
+      "banners": [
+        { "id": "kusuri_no_happy", "name": "くすりのハッピー", "reading": "くすりのはっぴー" },
+        { "id": "drug_shinseido", "name": "ドラッグ新生堂", "reading": "どらっぐしんせいどう" },
+        { "id": "happy_yakkyoku", "name": "ハッピー薬局", "reading": "はっぴーやっきょく" }
+      ] }
   ]
 }
